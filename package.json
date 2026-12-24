@@ -3,7 +3,6 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://123okmen.github.io/food-gacha-app/",
   "scripts": {
     "dev": "vite",
     "build": "node node_modules/.bin/tsc -b && node node_modules/.bin/vite build",

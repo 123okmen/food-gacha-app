@@ -61,11 +61,11 @@ export default function App() {
           setLocationName(lat.toFixed(3) + ", " + lng.toFixed(3) + " (Vị trí hiện tại)");
         },
         () => {
-          setLocationName("KDC Conic, Bình Chánh, TP.HCM");
+          setLocationName("TP. Hồ Chí Minh");
         }
       );
     } else {
-      setLocationName("KDC Conic, Bình Chánh, TP.HCM");
+      setLocationName("TP. Hồ Chí Minh");
     }
   };
 
